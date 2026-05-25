@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>Kropp Fitness</title>
+		<script type="module" crossorigin="" src="./js/index.min.js?v=1745843968394"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1745843968394">
+		<link rel="preload" as="style" href="./css/webfonts.min.css">
+		<link rel="stylesheet" media="print" onload="this.onload=null;this.removeAttribute('media');" href="./css/webfonts.min.css">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<a class="header__logo-link" href="#">
+					<img class="header__logo" src="data:image/png;base64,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" alt="Kropp Logo" loading="lazy">
+				</a>
+				<div class="header__menu menu">
+					<nav class="menu__body">
+						<ul class="menu__list">
+							<li class="menu__item">
+								<a href="#" class="menu__link is-active">
+									Home
+									<span></span>
+								</a>
+							</li>
+							<li class="menu__item">
+								<a href="#" class="menu__link">Pages</a>
+							</li>
+							<li class="menu__item">
+								<a href="#" class="menu__link">Portfolio</a>
+							</li>
+							<li class="menu__item">
+								<a href="#" class="menu__link">Blog</a>
+							</li>
+							<li class="menu__item">
+								<a href="#" class="menu__link">Shop</a>
+							</li>
+						</ul>
+					</nav>
+				</div>
+				<div class="header__actions">
+					<button class="header__button button" type="button" data-fls-dynamic=".menu__list, 479.98">Book now</button>
+					<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+						<span></span>
+					</button>
+				</div>
+			</header>
+			<main class="page page--home">
+				<h1 class="visually-hidden">Kropp Fitness Club</h1>
+				<section class="page__hero hero">
+					<h2 class="visually-hidden">Upcoming events</h2>
+					<div class="hero__slider hero-slider swiper" data-fls-slider="">
+						<div class="hero-slider__wrapper swiper-wrapper">
+							<div class="hero-slider__slide swiper-slide">
+								<div class="hero-slider__body">
+									<div class="hero-slider__info">
+										New event
+										<br>
+										coming up&nbsp;/&nbsp;
+										<time datetime="06-07">june 7</time>
+										&nbsp;-&nbsp;
+										<time datetime="06-13">13</time>
+									</div>
+									<h3 class="hero-slider__title">crossfit</h3>
+								</div>
+							</div>
+							<div class="hero-slider__slide swiper-slide">
+								<div class="hero-slider__body">
+									<div class="hero-slider__info">
+										New event
+										<br>
+										coming up&nbsp;/&nbsp;
+										<time datetime="07-17">July 17</time>
+										&nbsp;-&nbsp;
+										<time datetime="07-23">23</time>
+									</div>
+									<h3 class="hero-slider__title">crossfit</h3>
+								</div>
+							</div>
+							<div class="hero-slider__slide swiper-slide">
+								<div class="hero-slider__body">
+									<div class="hero-slider__info">
+										New event
+										<br>
+										coming up&nbsp;/&nbsp;
+										<time datetime="08-05">August 5</time>
+										&nbsp;-&nbsp;
+										<time datetime="08-10">10</time>
+									</div>
+									<h3 class="hero-slider__title">crossfit</h3>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="hero-slider__pagination pagination"></div>
+				</section>
+				<section class="page__motivation motivation">
+					<h2 class="visually-hidden">Motivation</h2>
+					<ul class="motivation__list">
+						<li class="motivation__item">
+							<div class="motivation-card container">
+								<div class="motivation-card__body">
+									<h3 class="motivation-card__title title-medium backdrop-title" data-title="Strong">Be you, just stronger! Power is in you</h3>
+									<div class="motivation-card__description">
+										<p>
+											Unum solum justo ex ius. Pro cu probo laboramus eius insolens euripidis te eos, ut agam tota.
+										</p>
+									</div>
+									<a class="motivation-card__button button button--transparent" href="#">
+										View more
+										<span class="--icon-arrow-btn"></span>
+									</a>
+								</div>
+								<div class="motivation-card__inner">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/motivation/01-600.webp 1x,./assets/img/motivation/01-600-2x.webp 2x,./assets/img/motivation/01-600-3x.webp 3x" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/motivation/01-1200.webp 1x,./assets/img/motivation/01-1200-2x.webp 2x,./assets/img/motivation/01-1200-3x.webp 3x" type="image/webp">
+										<img class="motivation-card__image" alt="A man pulling himself up on a horizontal bar" loading="lazy" src="./assets/img/motivation/01.webp" srcset="./assets/img/motivation/01.webp 1x,./assets/img/motivation/01-2x.webp 2x,./assets/img/motivation/01-3x.webp 3x">
+									</picture>
+								</div>
+							</div>
+						</li>
+						<li class="motivation__item">
+							<div class="motivation-card container">
+								<div class="motivation-card__body">
+									<h3 class="motivation-card__title title-medium backdrop-title" data-title="Start">Today is the best day to start!</h3>
+									<div class="motivation-card__description">
+										<p>
+											Sed abhorreant constituam consectetuer eu. At mei clita deserunt, his movet molestie nemore.
+										</p>
+									</div>
+									<a class="motivation-card__button button button--transparent" href="#">
+										View more
+										<span class="--icon-arrow-btn"></span>
+									</a>
+								</div>
+								<div class="motivation-card__inner">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/motivation/02-600.webp 1x,./assets/img/motivation/02-600-2x.webp 2x,./assets/img/motivation/02-600-3x.webp 3x" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/motivation/02-1200.webp 1x,./assets/img/motivation/02-1200-2x.webp 2x,./assets/img/motivation/02-1200-3x.webp 3x" type="image/webp">
+										<img class="motivation-card__image" alt="Man with dumbbells" loading="lazy" src="./assets/img/motivation/02.webp" srcset="./assets/img/motivation/02.webp 1x,./assets/img/motivation/02-2x.webp 2x,./assets/img/motivation/02-3x.webp 3x">
+									</picture>
+								</div>
+							</div>
+						</li>
+					</ul>
+				</section>
+				<section class="page__training training container-wide">
+					<h2 class="visually-hidden">Types of training</h2>
+					<ul class="training__list">
+						<li class="training__item">
+							<img class="training__image" src="./assets/img/training/01.svg" alt="" loading="lazy">
+							<h3 class="training__title">Maxpump</h3>
+						</li>
+						<li class="training__item">
+							<img class="training__image" src="./assets/img/training/02.svg" alt="" loading="lazy">
+							<h3 class="training__title">aron gym</h3>
+						</li>
+						<li class="training__item">
+							<img class="training__image" src="data:image/svg+xml,%3csvg%20width='122'%20height='141'%20viewBox='0%200%20122%20141'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M121.922%2035.3231L101.226%2023.375L82.0189%2034.4632V12.2767L61.3126%200.328613L40.6162%2012.2767V34.4532L21.4095%2023.365L0.703125%2035.3231V59.2293L19.9098%2070.3175L0.703125%2081.4058V105.312L21.3995%20117.26L40.6062%20106.172V128.348L61.3026%20140.296L81.9989%20128.348V106.172L101.206%20117.26L121.922%20105.312V81.4058L102.715%2070.3175L121.922%2059.2293V35.3231ZM101.226%2025.0947L119.692%2035.753L82.1389%2057.4996L82.0189%2036.1829L101.226%2025.0947ZM80.5292%2037.0428L80.6491%2058.3694L62.0624%2069.1377V24.6648L80.5292%2014.0064V37.0428ZM42.1059%2014.0064L60.5627%2024.6648V69.1377L42.1059%2058.4494V14.0064ZM21.3995%2025.0947L40.6062%2036.1829V57.5695L2.94278%2035.753L21.3995%2025.0947ZM2.19292%2058.3694V37.0528L39.8663%2058.8693L21.4095%2069.4577L2.19292%2058.3694ZM2.19292%20104.452V83.1355L20.6496%2093.7938V115.11L2.19292%20104.452ZM2.94278%2081.8357L21.7794%2070.9674L41.366%2059.7292L59.8228%2070.4175L21.4095%2092.494L2.94278%2081.8357ZM60.5627%20138.147L42.1059%20127.488V105.312L60.5627%2094.6537V138.147ZM42.1059%20103.592L40.9861%20104.242L22.1494%20115.12V93.8038L60.5627%2071.7273V92.9339L42.1059%20103.592ZM61.3126%2023.375L42.8558%2012.7167L61.3126%202.05834L79.7693%2012.7167L61.3126%2023.375ZM80.5191%20127.488L62.0624%20138.147V94.6537L80.5191%20105.312V127.488ZM100.476%20115.11L81.639%20104.232L80.5191%20103.582L62.0624%2092.924V71.7173L100.476%2093.7938V115.11ZM120.432%20104.452L101.975%20115.11V93.6138L120.432%2083.1255V104.452ZM119.672%2081.8357L101.066%2092.414L62.8023%2070.4275L81.389%2059.6592L99.7358%2070.3175L100.356%2070.6775L100.726%2070.8974L100.846%2070.9674L119.672%2081.8357ZM120.432%2058.3694L101.226%2069.4577L82.8887%2058.7994L120.442%2037.0528V58.3694H120.432Z'%20fill='white'/%3e%3c/svg%3e" alt="" loading="lazy">
+							<h3 class="training__title">fit & tone</h3>
+						</li>
+						<li class="training__item">
+							<img class="training__image" src="data:image/svg+xml,%3csvg%20width='141'%20height='127'%20viewBox='0%200%20141%20127'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M115.171%200.381348L88.9967%2015.378L89.0466%2054.4194L52.6148%2014.8681L25.9107%200.391346L0.65625%2014.6682V95.8602L26.1806%20110.107L52.3748%2095.6103V88.9517L87.9469%20126.243L140.625%2095.8302V14.6682L115.171%200.381348ZM91.4461%2018.1774L116.111%2032.3243V83.7929L91.4862%2057.0688L91.4461%2018.1774ZM3.10572%2017.4776L25.4608%2030.3847L87.0771%2096.59L87.0971%20121.784L25.0409%2056.7189V106.658L3.10572%2094.4305V17.4776ZM49.9254%2086.6022V94.1806L27.3704%20106.658V62.7775L50.0653%2086.6022H49.9254ZM138.296%2094.4405L89.5265%20122.584L89.5066%2095.6403L26.9904%2028.4751L4.33543%2015.398L25.9506%203.17073L51.125%2016.8177L118.56%2090.0115V30.9146L92.6758%2016.0779L115.241%203.16073L138.296%2016.0779V94.4405Z'%20fill='white'/%3e%3c/svg%3e" alt="" loading="lazy">
+							<h3 class="training__title">forza</h3>
+						</li>
+						<li class="training__item">
+							<img class="training__image" src="data:image/svg+xml,%3csvg%20width='140'%20height='143'%20viewBox='0%200%20140%20143'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M138.249%2050.1336C133.653%2035.6161%20124.451%2022.992%20112.037%2014.1736C99.6222%205.35515%2084.6722%200.822923%2069.451%201.26346C54.2298%201.704%2039.5668%207.09329%2027.6833%2016.6149C15.7999%2026.1366%207.34345%2039.2718%203.59495%2054.0308C-0.15356%2068.7898%201.01016%2084.3683%206.90984%2098.4066C12.8095%20112.445%2023.1237%20124.178%2036.29%20131.828C49.4562%20139.479%2064.7571%20142.63%2079.8748%20140.804C94.9925%20138.978%20109.103%20132.275%20120.07%20121.71H120.1L120.669%20121.14C123.42%20118.377%20124.962%20114.636%20124.958%20110.737C124.954%20106.839%20123.403%20103.101%20120.646%20100.344C117.89%2097.5876%20114.152%2096.0369%20110.253%2096.0326C106.355%2096.0282%20102.613%2097.5705%2099.8506%20100.321V100.311C94.2153%20105.826%2087.0944%20109.579%2079.3593%20111.11C71.6243%20112.641%2063.6108%20111.884%2056.2993%20108.932C48.9879%20105.979%2042.6957%20100.959%2038.1931%2094.4859C33.6904%2088.0129%2031.1724%2080.3675%2030.9473%2072.4856C30.7223%2064.6037%2032.7999%2056.8272%2036.9259%2050.1077C41.0519%2043.3883%2047.0474%2038.0174%2054.1785%2034.6524C61.3095%2031.2874%2069.2668%2030.0743%2077.0766%2031.1616C84.8864%2032.2488%2092.2099%2035.5893%2098.1507%2040.774L100.121%2042.7539C101.041%2043.6869%20101.555%2044.9462%20101.551%2046.2569C101.547%2047.5676%20101.024%2048.8234%20100.097%2049.7503C99.1705%2050.6771%2097.9147%2051.1997%2096.6039%2051.2041C95.2932%2051.2085%2094.0339%2050.6942%2093.1009%2049.7736L90.3711%2047.0337L90.2711%2047.1337C90.2277%2047.0118%2090.1556%2046.9021%2090.061%2046.8137C85.4259%2043.3037%2079.8905%2041.1801%2074.097%2040.6894C68.3036%2040.1988%2062.4898%2041.3612%2057.3304%2044.0418C52.171%2046.7224%2047.8776%2050.8112%2044.9485%2055.8336C42.0193%2060.8561%2040.5747%2066.6062%2040.782%2072.4167C40.9894%2078.2272%2042.8404%2083.8598%2046.1201%2088.6606C49.3999%2093.4615%2053.9738%2097.2338%2059.3111%2099.5397C64.6485%20101.846%2070.5304%20102.591%2076.2741%20101.688C82.0179%20100.786%2087.388%2098.2729%2091.761%2094.4413C92.5844%2093.5215%2093.0362%2092.3283%2093.0288%2091.0938C93.0214%2089.8593%2092.5553%2088.6716%2091.721%2087.7617C89.7511%2085.6318%2086.3813%2086.1918%2084.7113%2087.5617C81.6667%2090.0379%2077.9869%2091.6076%2074.0924%2092.0917C70.1979%2092.5757%2066.2457%2091.9544%2062.6876%2090.2988C59.1294%2088.6432%2056.1087%2086.0201%2053.9706%2082.7292C51.8325%2079.4383%2050.6633%2075.6123%2050.5965%2071.6884C50.5297%2067.7645%2051.5681%2063.901%2053.5929%2060.5392C55.6178%2057.1774%2058.5474%2054.453%2062.0472%2052.6773C65.547%2050.9016%2069.4757%2050.1462%2073.3844%2050.4974C77.2931%2050.8486%2081.0243%2052.2922%2084.1514%2054.6633L84.1813%2054.6433L85.9513%2056.4133C88.7142%2059.1638%2092.4553%2060.7061%2096.3539%2060.7018C100.253%2060.6974%20103.99%2059.1467%20106.747%2056.39C109.504%2053.6333%20111.054%2049.8956%20111.059%2045.997C111.063%2042.0983%20109.521%2038.3572%20106.77%2035.5943L106.55%2035.3743C106.516%2035.217%20106.44%2035.0718%20106.33%2034.9543C99.1673%2028.0999%2090.1407%2023.5119%2080.3816%2021.7652C70.6225%2020.0186%2060.5649%2021.1909%2051.4691%2025.1355C42.3734%2029.08%2034.644%2035.6211%2029.2497%2043.9394C23.8553%2052.2576%2021.036%2061.9828%2021.1447%2071.8964C21.2535%2081.81%2024.2855%2091.471%2029.8611%2099.6689C35.4366%20107.867%2043.3077%20114.237%2052.4877%20117.981C61.6678%20121.725%2071.7487%20122.676%2081.4671%20120.716C91.1856%20118.756%20100.109%20113.971%20107.12%20106.961C107.135%20106.926%20107.152%20106.893%20107.17%20106.861C108.073%20106.017%20109.259%20105.541%20110.495%20105.527C111.731%20105.513%20112.927%20105.962%20113.848%20106.786C114.77%20107.609%20115.35%20108.748%20115.474%20109.978C115.598%20111.207%20115.258%20112.439%20114.52%20113.43C105.389%20122.757%2093.4715%20128.862%2080.5668%20130.822C67.6621%20132.782%2054.4699%20130.492%2042.9809%20124.297C31.4919%20118.102%2022.3293%20108.339%2016.8758%2096.4798C11.4223%2084.6209%209.97363%2071.3101%2012.7485%2058.5557C15.5234%2045.8013%2022.3713%2034.2955%2032.2588%2025.7743C42.1463%2017.2531%2054.5371%2012.1788%2067.5613%2011.3172C80.5856%2010.4556%2093.5367%2013.8534%20104.461%2020.9979C115.384%2028.1423%20123.688%2038.6459%20128.119%2050.9235C128.849%2052.9534%20130.559%2055.9133%20134.049%2055.6933C134.724%2055.6925%20135.39%2055.5354%20135.994%2055.2342C136.598%2054.9331%20137.124%2054.496%20137.531%2053.9574C137.938%2053.4188%20138.214%2052.7932%20138.339%2052.1298C138.463%2051.4664%20138.433%2050.7831%20138.249%2050.1336Z'%20stroke='white'%20stroke-width='1.9999'%20stroke-miterlimit='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e" alt="" loading="lazy">
+							<h3 class="training__title">balance fitness</h3>
+						</li>
+						<li class="training__item">
+							<img class="training__image" src="./assets/img/training/06.svg" alt="" loading="lazy">
+							<h3 class="training__title">body sculpt</h3>
+						</li>
+					</ul>
+				</section>
+				<section class="page__join-us join-us">
+					<div class="join-us__wrapper">
+						<video class="join-us__video" src="" width="960" height="600" poster="./assets/img/video/poster.jpg"></video>
+						<button class="join-us__video-btn" type="button">
+							Play
+							<span class="--icon-arrow-btn"></span>
+						</button>
+					</div>
+					<div class="join-us__body container">
+						<h2 class="join-us__title">JOIN US</h2>
+						<form class="join-us__form form-join-us">
+							<header class="form-join-us__header">
+								<h3 class="form-join-us__title backdrop-title backdrop-title--center title-big" data-title="GO!">Start here</h3>
+								<div class="form-join-us__subtitle">fill the form below to start your journey</div>
+							</header>
+							<div class="form-join-us__body">
+								<label class="visually-hidden" for="username">Name</label>
+								<input class="form-join-us__input input" type="text" name="" id="username" data-error="Error" placeholder="Name" data-fls-input="">
+								<label class="visually-hidden" for="useremail">Email</label>
+								<input class="form-join-us__input input" type="email" name="" id="useremail" data-error="Error" placeholder="Email" data-fls-input="">
+								<button class="form-join-us__button button button--transparent" type="submit">
+									Subscribe
+									<span class="--icon-arrow-btn"></span>
+								</button>
+							</div>
+						</form>
+					</div>
+				</section>
+				<section class="page__location location container-wide">
+					<div class="location__map">
+						<iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d61868096.35583529!2d2.5219589972290004!3d18.836934351861977!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2spl!4v1745821114821!5m2!1sen!2spl" style="border: 0" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+					</div>
+					<div class="location__body">
+						<h2 class="location__title title-medium backdrop-title backdrop-title--center" data-title="Look">Find us near you</h2>
+						<div class="location__description">
+							<p>
+								Nec suas signiferumque id. An eum labore commodo principes. Usu diam noluisse cu, nam adipisci
+							</p>
+						</div>
+						<a class="location__button button button--transparent" href="#">
+							view more
+							<span class="--icon-arrow-btn"></span>
+						</a>
+					</div>
+				</section>
+				<section class="page__family family">
+					<header class="family__header container">
+						<h2 class="family__title title-big backdrop-title backdrop-title--center" data-title="Part">be a part of our fit family</h2>
+						<div class="family__description">
+							<p>Training helps you think and feel better. join us!</p>
+						</div>
+					</header>
+					<div class="family__body container-wide">
+						<div class="family__item">
+							<picture>
+								<source media="(max-width: 600px)" srcset="./assets/img/family/01-600.webp 1x,./assets/img/family/01-600-2x.webp 2x,./assets/img/family/01-600-3x.webp 3x" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/family/01-1200.webp 1x,./assets/img/family/01-1200-2x.webp 2x,./assets/img/family/01-1200-3x.webp 3x" type="image/webp">
+								<img class="family__image" alt="" loading="lazy" src="./assets/img/family/01.webp" srcset="./assets/img/family/01.webp 1x,./assets/img/family/01-2x.webp 2x,./assets/img/family/01-3x.webp 3x">
+							</picture>
+						</div>
+						<div class="family__item">
+							<picture>
+								<source media="(max-width: 600px)" srcset="./assets/img/family/02-600.webp 1x,./assets/img/family/02-600-2x.webp 2x,./assets/img/family/02-600-3x.webp 3x" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/family/02-1200.webp 1x,./assets/img/family/02-1200-2x.webp 2x,./assets/img/family/02-1200-3x.webp 3x" type="image/webp">
+								<img class="family__image" alt="" loading="lazy" src="./assets/img/family/02.webp" srcset="./assets/img/family/02.webp 1x,./assets/img/family/02-2x.webp 2x,./assets/img/family/02-3x.webp 3x">
+							</picture>
+						</div>
+						<div class="family__item">
+							<picture>
+								<source media="(max-width: 600px)" srcset="./assets/img/family/03-600.webp 1x,./assets/img/family/03-600-2x.webp 2x,./assets/img/family/03-600-3x.webp 3x" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/family/03-1200.webp 1x,./assets/img/family/03-1200-2x.webp 2x,./assets/img/family/03-1200-3x.webp 3x" type="image/webp">
+								<img class="family__image" alt="" loading="lazy" src="./assets/img/family/03.webp" srcset="./assets/img/family/03.webp 1x,./assets/img/family/03-2x.webp 2x,./assets/img/family/03-3x.webp 3x">
+							</picture>
+						</div>
+						<div class="family__item">
+							<picture>
+								<source media="(max-width: 600px)" srcset="./assets/img/family/04-600.webp 1x,./assets/img/family/04-600-2x.webp 2x,./assets/img/family/04-600-3x.webp 3x" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/family/04-1200.webp 1x,./assets/img/family/04-1200-2x.webp 2x,./assets/img/family/04-1200-3x.webp 3x" type="image/webp">
+								<img class="family__image" alt="" loading="lazy" src="./assets/img/family/04.webp" srcset="./assets/img/family/04.webp 1x,./assets/img/family/04-2x.webp 2x,./assets/img/family/04-3x.webp 3x">
+							</picture>
+						</div>
+					</div>
+				</section>
+				<section class="page__calculate calculate">
+					<div class="calculate__inner container">
+						<div class="calculate__body">
+							<h2 class="calculate__title title-medium backdrop-title" data-title="bmi">Input your BMI</h2>
+							<div class="calculate__description">
+								<p>
+									Duo graece ponderum ne, ei mel aliquando. Pro te tamquam nonumes, nam no nemore epicurei
+								</p>
+							</div>
+							<form class="calculate__form form-calculate">
+								<div class="form-calculate__body">
+									<label class="visually-hidden" for="height">Height</label>
+									<input class="form-calculate__input input" type="number" name="" id="height" placeholder="Height / cm" data-fls-input="">
+									<label class="visually-hidden" for="weight">Weight</label>
+									<input class="form-calculate__input input" type="number" name="" id="weight" placeholder="Weight / kg" data-fls-input="">
+									<label class="visually-hidden" for="age">Age</label>
+									<input class="form-calculate__input input" type="number" name="" id="age" placeholder="Age" data-fls-input="">
+									<label class="visually-hidden" for="gender">Gender</label>
+									<select class="form-calculate__input input" name="" id="gender" required>
+										<option value="" disabled selected>Gender</option>
+										<option value="male">Male</option>
+										<option value="female">Female</option>
+									</select>
+									<label class="visually-hidden" for="activity-factor">Select an activity factor</label>
+									<select class="form-calculate__input input input--wide" name="" id="activity-factor" required>
+										<option value="" disabled selected>Select an activity factor</option>
+										<option value="1">1</option>
+										<option value="2">2</option>
+									</select>
+								</div>
+								<button class="form-calculate__button button button--transparent" type="submit">
+									Calculate
+									<span class="--icon-arrow-btn"></span>
+								</button>
+							</form>
+						</div>
+						<div class="calculate__table-wrapper">
+							<table class="calculate-table">
+								<thead>
+									<tr>
+										<th>BMI</th>
+										<th>Weight status</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td>Below 18.5</td>
+										<td>Underweight</td>
+									</tr>
+									<tr>
+										<td>18.5 - 24.9</td>
+										<td>Healthy</td>
+									</tr>
+									<tr>
+										<td>25.0 - 29.9</td>
+										<td>Overweight</td>
+									</tr>
+									<tr>
+										<td>30.0 - and Above</td>
+										<td>Obese</td>
+									</tr>
+								</tbody>
+								<tfoot>
+									<tr>
+										<td colspan="2">
+											<b>BMR</b>
+											Metabolic Rate /
+											<b>BMI</b>
+											Body Mass Index
+										</td>
+									</tr>
+								</tfoot>
+							</table>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__main main-footer">
+					<div class="main-footer__inner container">
+						<header class="main-footer__header">
+							<a class="main-footer__logo-link" href="#">
+								<picture>
+									<source media="(max-width: 600px)" srcset="./assets/img/footer-logo-600.webp 1x,./assets/img/footer-logo-600-2x.webp 2x,./assets/img/footer-logo-600-3x.webp 3x" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/footer-logo-1200.webp 1x,./assets/img/footer-logo-1200-2x.webp 2x,./assets/img/footer-logo-1200-3x.webp 3x" type="image/webp">
+									<img class="main-footer__logo" alt="" loading="lazy" src="./assets/img/footer-logo.webp" srcset="./assets/img/footer-logo.webp 1x,./assets/img/footer-logo-2x.webp 2x,./assets/img/footer-logo-3x.webp 3x">
+								</picture>
+							</a>
+							<div class="main-footer__description">
+								<p>
+									please feel free to send us an e-mail at
+									<a href="mailto:kropp@qodeinteractive.com">kropp@qodeinteractive.com</a>
+									For any additional inquiries
+								</p>
+							</div>
+						</header>
+						<div class="main-footer__body">
+							<div class="main-footer__column footer-column">
+								<h2 class="footer-column__title">About</h2>
+								<p class="footer-column__about">
+									Shape up your site with Kropp, a theme especially made for fitness & gym websites.
+								</p>
+							</div>
+							<div class="main-footer__column footer-column">
+								<h2 class="footer-column__title">Working hours</h2>
+								<div class="footer-column__schedule">
+									Monday - Friday
+									<br>
+									<time datetime="05:30/24:00">05:30 - 24:00</time>
+								</div>
+								<div class="footer-column__schedule">
+									Weekdays
+									<br>
+									<time datetime="00:00/24:00">00:00 - 24:00</time>
+								</div>
+							</div>
+							<div class="main-footer__column footer-column">
+								<h2 class="footer-column__title">Location</h2>
+								<address class="footer-column__address">
+									68 Jay Street, Brooklyn,
+									<br>
+									NY 11201, United States
+								</address>
+								<div class="footer-column__contacts footer-contacts">
+									<ul class="footer-contacts__list">
+										<li class="footer-contacts__item">
+											<a class="footer-contacts__link" href="mailto:kropp@qodeinteractive.com">kropp@qodeinteractive.com</a>
+										</li>
+										<li class="footer-contacts__item">
+											<a class="footer-contacts__link" href="tel:+17184076400">+ (1) 718 - 407 - 6400</a>
+										</li>
+									</ul>
+								</div>
+							</div>
+							<div class="main-footer__column footer-column">
+								<h2 class="footer-column__title has-arrow">start now</h2>
+								<form class="footer-column__subscribe">
+									<label class="visually-hidden" for="subscribe">Subscribe</label>
+									<input class="footer-column__input input input--footer" type="email" name="" id="subscribe" data-error="Error" placeholder="Email" data-fls-input="">
+									<button class="footer-column__button" type="submit" title="Subscribe">
+										<span class="visually-hidden">Subscribe</span>
+										<span class="--icon-arrow-btn"></span>
+									</button>
+								</form>
+								<div class="footer-column__soc1als soc1als">
+									<ul class="soc1als__list">
+										<li class="soc1als__item">
+											<a class="soc1als__link" href="#" target="_blank">
+												<span class="--icon-tiktok"></span>
+											</a>
+										</li>
+										<li class="soc1als__item">
+											<a class="soc1als__link" href="#" target="_blank">
+												<span class="--icon-youtube"></span>
+											</a>
+										</li>
+										<li class="soc1als__item">
+											<a class="soc1als__link" href="#" target="_blank">
+												<span class="--icon-instagram"></span>
+											</a>
+										</li>
+										<li class="soc1als__item">
+											<a class="soc1als__link" href="#" target="_blank">
+												<span class="--icon-facebook"></span>
+											</a>
+										</li>
+										<li class="soc1als__item">
+											<a class="soc1als__link" href="#" target="_blank">
+												<span class="--icon-twitter"></span>
+											</a>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="footer__extra extra-footer">
+					<div class="extra-footer__inner container">
+						<div class="extra-footer__copyright">
+							©
+							<time datetime="2022">2022</time>
+							Qode Interactive, All Rights Reserved |
+							<a href="#">Privacy Policy</a>
+							|
+							<a href="#">Contact Us</a>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
